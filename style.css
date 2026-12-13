@@ -11,6 +11,7 @@ header,main,footer{max-width:46rem;margin:0 auto;padding:1rem}
 header{position:sticky;top:0;z-index:2;background:color-mix(in srgb,var(--bg) 85%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;text-align:center;border-bottom:1px solid var(--border)}
 .brand{display:inline-flex;align-items:center;gap:.75rem;line-height:1;font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--text)}
 .brand img{display:block;flex:none;padding:.25rem;border-radius:.75rem;box-shadow:0 1px 3px rgb(0 0 0/.25)}
+header nav{flex-basis:100%}
 nav{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .5rem}
 nav a{padding:.5rem .75rem;border-radius:999px;color:var(--muted);text-decoration:none;transition:background-color .15s,color .15s}
 nav a:hover{background:var(--note);color:var(--text)}
@@ -24,6 +25,8 @@ p,ul,ol{margin:.75rem 0}
 li{margin:.4rem 0}
 .updated{color:var(--muted);margin-top:0}
 .note{background:var(--note);border:1px solid var(--border);border-radius:.75rem;padding:.75rem 1rem;margin:1rem 0}
+.store{display:inline-flex;align-items:center;min-height:2.75rem;padding:.5rem 1.25rem;border-radius:999px;background:var(--link);color:var(--bg);font-weight:700;text-decoration:none}
+.store:hover{text-decoration:underline}
 .pages{list-style:none;padding:0}
 .pages li{display:flex;flex-direction:column;margin:.75rem 0;padding:.9rem 1.1rem;border:1px solid var(--border);border-radius:.9rem;transition:border-color .15s}
 .pages li:hover,.pages li:focus-within{border-color:var(--link)}
